@@ -5,9 +5,10 @@ What is needed for the installation.
 Electronics: 
 
  * 3 raspberry pis (or any linux / windows / macOS computer with USB in fact)
- * 9 arduino 
+ * 10 arduino 
  * neopixel (or generic WS2812 stripes), at least 10 meters
  * speakers if you want sound
+ * 1 button to restart the game (we use a classical electrical switch)
 
 Network: 
 
@@ -15,7 +16,7 @@ Network:
  * 3 Ethernet cables:
     * 1x 1 meter 
     * 2x 3 (or more) meters
- * 9 usb cables (between arduinos and PCs)
+ * 10 usb cables (between arduinos and PCs)
    * 4x 50cm - 1m
    * 5x 3m or more
 
