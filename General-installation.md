@@ -7,3 +7,7 @@
 # Mechanics
 
 * Use some mechanical wire, do not let the weight on the electrical / network wires
+
+# Sound
+
+* Only the master has sound activated, plug the speaker on the "master" computer
