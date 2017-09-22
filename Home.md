@@ -4,6 +4,7 @@ Artefact is an interactive tangible experience.
 
 You can find the information about the installation setup here : 
 
-* bill of material
-* software
-* general setup information
+* [[bill of material|Bill of Material]]
+* [[electrical wiring|Electronics]]
+* [[software installation|Software installation]]
+* [[general setup information|General installation]]
