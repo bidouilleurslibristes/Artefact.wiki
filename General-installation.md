@@ -10,4 +10,4 @@
 
 # Sound
 
-* Only the master has sound activated, plug the speaker on the "master" computer
+* Only the master has the sound activated, plug the speaker on the "master" computer
