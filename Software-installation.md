@@ -8,9 +8,7 @@ Note: the master computer is also a slave to reduce the number of devices...
 
 # Installation
 
-Follow the ansible playbooks. 
-
-It is not expected to be at the last version, so check everything is working...
+Follow the ansible playbooks. It is not expected to be at the last version, so check everything is working...
 
 # Ops
 
