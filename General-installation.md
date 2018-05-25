@@ -1,7 +1,7 @@
 # Wiring 
 
 * Any arduino can be connected to any slave
-* The panels should be at the right position (id is hardcoded)
+* The panels should be at the right position (id is hardcoded, the right number id is written at the back of the panel, the GOOD one is the one on the BOTTOM)
 * The led strips should be at the right position (each wire correspond to a position)
 
 # Mechanics
